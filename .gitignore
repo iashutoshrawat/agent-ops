@@ -1,1 +1,18 @@
 .env
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Virtual env
+.venv/
+venv/
+
+# MLflow local tracking (Phase 5)
+mlruns/
+
+# OS / editor
+.DS_Store
